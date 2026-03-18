@@ -1,0 +1,19 @@
+# Map TalonFX device IDs to human-readable motor names.
+# Edit these names to match your robot's motor assignments.
+
+TalonFX-1: "Drive FL"        # KrakenX60
+TalonFX-2: "Drive FL Steer"  # KrakenX44
+TalonFX-3: "Drive FR"        # KrakenX60
+TalonFX-4: "Drive FR Steer"  # KrakenX44
+TalonFX-5: "Drive BL"        # KrakenX60
+TalonFX-6: "Drive BL Steer"  # KrakenX44
+TalonFX-7: "Drive BR"        # KrakenX60
+TalonFX-8: "Drive BR Steer"  # KrakenX44
+TalonFX-9: "Collector"        # KrakenX44
+TalonFX-10: "Collector Pivot" # KrakenX44
+TalonFX-11: "Spindexer"      # KrakenX60
+TalonFX-12: "Transfer"       # KrakenX44
+TalonFX-13: "Turret"         # KrakenX44
+TalonFX-14: "Hood"           # KrakenX44
+TalonFX-15: "Shooter Left"   # KrakenX60
+TalonFX-16: "Shooter Right"  # KrakenX60
